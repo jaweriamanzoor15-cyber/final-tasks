@@ -1,0 +1,24 @@
+{
+  "intents": [
+    {
+      "tag": "admission_requirements",
+      "patterns": ["requirements", "eligibility", "criteria"],
+      "responses": ["You need at least 60% marks and must pass the entry test."]
+    },
+    {
+      "tag": "deadlines",
+      "patterns": ["deadline", "last date", "apply date"],
+      "responses": ["Admissions close on August 15."]
+    },
+    {
+      "tag": "programs",
+      "patterns": ["programs", "courses", "degrees"],
+      "responses": ["We offer BSCS, BBA, and Engineering programs."]
+    },
+    {
+      "tag": "fees",
+      "patterns": ["fees", "tuition", "cost"],
+      "responses": ["The average semester fee is 50,000 PKR."]
+    }
+  ]
+}
